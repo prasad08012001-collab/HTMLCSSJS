@@ -1,0 +1,23 @@
+body    {
+            background-color: lightblue;
+        }
+        h1
+        {
+            background-color: yellow;
+            ;
+        }
+ .prasad {
+    background-color: violet;
+    color: red;
+ }       
+ #kimidi {
+    background-color: rebeccapurple;
+    color: black;
+ }
+ #prasadkimidi
+ {
+    background-color: green;
+    color: white;
+    height: 10vh;
+    width: 20vw;
+ }
